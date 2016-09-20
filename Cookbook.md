@@ -3,7 +3,7 @@
 ### ractive-routes recipes
 
 #### Simple route declaration.
-```html
+```html5
 <main>
   <Router base="/">
     <Route path="/">
