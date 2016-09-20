@@ -3,7 +3,7 @@
 ### ractive-routes recipes
 
 #### Simple route declaration.
-```html5
+```html
 <main>
   <Router base="/">
     <Route path="/">
@@ -15,12 +15,16 @@
   </Router>
 </main>
 <script type="text/ecmascript">
-  let Routing = require( 'ractive-routes' );
-  let Home    = require( './components/home.html' );
-  let About   = require( './components/about.html' );
-
-  component.exports = {
-    components: { Router: Routing.Router, Route: Routing.Route, Home, About}
-  }
+  /* Component Code here */
 </script>
+```
+
+```es6
+let Routing = require( 'ractive-routes' );
+let Home    = require( './components/home.html' );
+let About   = require( './components/about.html' );
+
+component.exports = {
+  components: { Router: Routing.Router, Route: Routing.Route, Home, About}
+}
 ```
