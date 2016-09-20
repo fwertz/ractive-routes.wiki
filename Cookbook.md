@@ -14,4 +14,13 @@
     </Route>
   </Router>
 </main>
+<script type="text/ecmascript">
+  let Routing = require( 'ractive-routes' );
+  let Home    = require( './components/home.html' );
+  let About   = require( './components/about.html' );
+
+  component.exports = {
+    components: { Router: Routing.Router, Route: Routing.Route, Home, About}
+  }
+</script>
 ```
