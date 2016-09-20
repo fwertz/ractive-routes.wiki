@@ -1,6 +1,6 @@
 ## ractive-routes cookbook
 
-#### Simple route declaration.
+### Simple route declaration.
 ```html
 <main>
   <Router base="/">
