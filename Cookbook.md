@@ -1,6 +1,4 @@
-### ractive-routes recipes
-
-### ractive-routes recipes
+## ractive-routes cookbook
 
 #### Simple route declaration.
 ```html
