@@ -19,6 +19,7 @@
 </script>
 ```
 
+_Said component code_
 ```es6
 let Routing = require( 'ractive-routes' );
 let Home    = require( './components/home.html' );
